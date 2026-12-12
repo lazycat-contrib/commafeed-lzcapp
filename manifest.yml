@@ -9,7 +9,7 @@ application:
 services:
   commafeed:
     # athou/commafeed:7.1.0-h2-jvm
-    # upstream: docker.io/athou/commafeed:7.6.2-h2-jvm
-    image: registry.lazycat.cloud/czyt/athou/commafeed:63d685ded3621c49
+    # upstream: docker.io/athou/commafeed:7.7.1-h2-jvm
+    image: registry.lazycat.cloud/czyt/athou/commafeed:8708eff7d4ed9274
     binds:
       - /lzcapp/var/data:/commafeed/data
